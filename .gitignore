@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.env
+data/note_auto.db
+data/playwright_state.json
+data/*.log
+drafts/*.md
+drafts/image/
+dist/
+*.egg-info/
+.claude/
